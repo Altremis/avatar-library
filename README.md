@@ -1,6 +1,6 @@
 # Altremis avatar library
 
-24 people for the 3D office of Daftar. Daftar reads `library.json` and loads a face from here when an agent uses it.
+23 people for the 3D office of Daftar. Daftar reads `library.json` and loads a face from here when an agent uses it.
 
 | File | What |
 |---|---|

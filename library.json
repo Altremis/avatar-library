@@ -1,6 +1,6 @@
 {
  "name": "Altremis avatar library",
- "version": 1,
+ "version": 2,
  "licence": "MIT, Microsoft Rocketbox. See LICENSE.txt",
  "faces": [
   {
@@ -18,14 +18,6 @@
    "kind": "clinic",
    "model": "faces/f02.glb",
    "picture": "faces/f02.jpg"
-  },
-  {
-   "id": "f03",
-   "sex": "f",
-   "label": "Cardigan and blue shirt",
-   "kind": "office",
-   "model": "faces/f03.glb",
-   "picture": "faces/f03.jpg"
   },
   {
    "id": "f04",
