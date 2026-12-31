@@ -1,0 +1,199 @@
+{
+ "name": "Altremis avatar library",
+ "version": 1,
+ "licence": "MIT, Microsoft Rocketbox. See LICENSE.txt",
+ "faces": [
+  {
+   "id": "f01",
+   "sex": "f",
+   "label": "Doctor, white coat",
+   "kind": "clinic",
+   "model": "faces/f01.glb",
+   "picture": "faces/f01.jpg"
+  },
+  {
+   "id": "f02",
+   "sex": "f",
+   "label": "Clinic uniform",
+   "kind": "clinic",
+   "model": "faces/f02.glb",
+   "picture": "faces/f02.jpg"
+  },
+  {
+   "id": "f03",
+   "sex": "f",
+   "label": "Cardigan and blue shirt",
+   "kind": "office",
+   "model": "faces/f03.glb",
+   "picture": "faces/f03.jpg"
+  },
+  {
+   "id": "f04",
+   "sex": "f",
+   "label": "White headscarf",
+   "kind": "office",
+   "model": "faces/f04.glb",
+   "picture": "faces/f04.jpg"
+  },
+  {
+   "id": "f05",
+   "sex": "f",
+   "label": "Chef",
+   "kind": "restaurant",
+   "model": "faces/f05.glb",
+   "picture": "faces/f05.jpg"
+  },
+  {
+   "id": "f06",
+   "sex": "f",
+   "label": "Grey jacket, short fair hair",
+   "kind": "office",
+   "model": "faces/f06.glb",
+   "picture": "faces/f06.jpg"
+  },
+  {
+   "id": "f07",
+   "sex": "f",
+   "label": "Green top",
+   "kind": "casual",
+   "model": "faces/f07.glb",
+   "picture": "faces/f07.jpg"
+  },
+  {
+   "id": "f08",
+   "sex": "f",
+   "label": "Pink shirt",
+   "kind": "casual",
+   "model": "faces/f08.glb",
+   "picture": "faces/f08.jpg"
+  },
+  {
+   "id": "f09",
+   "sex": "f",
+   "label": "Brown jacket",
+   "kind": "casual",
+   "model": "faces/f09.glb",
+   "picture": "faces/f09.jpg"
+  },
+  {
+   "id": "m01",
+   "sex": "m",
+   "label": "Doctor with a moustache",
+   "kind": "clinic",
+   "model": "faces/m01.glb",
+   "picture": "faces/m01.jpg"
+  },
+  {
+   "id": "m02",
+   "sex": "m",
+   "label": "White coat",
+   "kind": "clinic",
+   "model": "faces/m02.glb",
+   "picture": "faces/m02.jpg"
+  },
+  {
+   "id": "m03",
+   "sex": "m",
+   "label": "Dark suit, green tie",
+   "kind": "office",
+   "model": "faces/m03.glb",
+   "picture": "faces/m03.jpg"
+  },
+  {
+   "id": "m04",
+   "sex": "m",
+   "label": "Beige sweater",
+   "kind": "office",
+   "model": "faces/m04.glb",
+   "picture": "faces/m04.jpg"
+  },
+  {
+   "id": "m05",
+   "sex": "m",
+   "label": "Grey shirt",
+   "kind": "office",
+   "model": "faces/m05.glb",
+   "picture": "faces/m05.jpg"
+  },
+  {
+   "id": "m06",
+   "sex": "m",
+   "label": "White kurta and cap",
+   "kind": "shop",
+   "model": "faces/m06.glb",
+   "picture": "faces/m06.jpg"
+  },
+  {
+   "id": "m07",
+   "sex": "m",
+   "label": "Blue sports jacket",
+   "kind": "casual",
+   "model": "faces/m07.glb",
+   "picture": "faces/m07.jpg"
+  },
+  {
+   "id": "m08",
+   "sex": "m",
+   "label": "Black suit, red tie",
+   "kind": "office",
+   "model": "faces/m08.glb",
+   "picture": "faces/m08.jpg"
+  },
+  {
+   "id": "m09",
+   "sex": "m",
+   "label": "Blue suit",
+   "kind": "office",
+   "model": "faces/m09.glb",
+   "picture": "faces/m09.jpg"
+  },
+  {
+   "id": "m10",
+   "sex": "m",
+   "label": "Grey waistcoat",
+   "kind": "hotel",
+   "model": "faces/m10.glb",
+   "picture": "faces/m10.jpg"
+  },
+  {
+   "id": "m11",
+   "sex": "m",
+   "label": "White shirt and tie",
+   "kind": "office",
+   "model": "faces/m11.glb",
+   "picture": "faces/m11.jpg"
+  },
+  {
+   "id": "m12",
+   "sex": "m",
+   "label": "Tweed jacket, grey hair",
+   "kind": "office",
+   "model": "faces/m12.glb",
+   "picture": "faces/m12.jpg"
+  },
+  {
+   "id": "m13",
+   "sex": "m",
+   "label": "Outdoor waistcoat, grey beard",
+   "kind": "shop",
+   "model": "faces/m13.glb",
+   "picture": "faces/m13.jpg"
+  },
+  {
+   "id": "m14",
+   "sex": "m",
+   "label": "Red shirt",
+   "kind": "casual",
+   "model": "faces/m14.glb",
+   "picture": "faces/m14.jpg"
+  },
+  {
+   "id": "m15",
+   "sex": "m",
+   "label": "Patterned cardigan",
+   "kind": "shop",
+   "model": "faces/m15.glb",
+   "picture": "faces/m15.jpg"
+  }
+ ]
+}
